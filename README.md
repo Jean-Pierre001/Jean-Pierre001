@@ -29,7 +29,7 @@ Diseño y desarrollo soluciones de software completas: desde la arquitectura y l
 Desarrollada con Electron y Node.js, integra Express, yt-dlp y FFmpeg. Incluye procesamiento multimedia y seguimiento del progreso de las tareas.
 
 <p align="center">
-  <img src="assets/softwarefreemp3-preview.svg" alt="Vista conceptual de SoftwareFreeMp3" width="100%" />
+  <img src="assets/image.png" alt="Vista conceptual de SoftwareFreeMp3" width="100%" />
 </p>
 
 [Ver repositorio](https://github.com/Jean-Pierre001/SoftwareFreeMp3)
