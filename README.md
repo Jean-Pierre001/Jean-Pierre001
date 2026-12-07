@@ -6,7 +6,7 @@ Me interesa diseñar y desarrollar soluciones de software completas, desde la ar
 
 ## Tecnologías
 
-![JavaScript](https://img.shields.io/badge/JavaScript- ES?style=flat&logo=javascript&logoColor=black&color=F7DF1E)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
@@ -55,6 +55,6 @@ Proyecto full-stack con Node.js, Express y EJS, enfocado en integrar una tienda 
 
 ---
 
-## Contacto
+## Más proyectos
 
-Podés explorar mis repositorios públicos desde [mi perfil de GitHub](https://github.com/Jean-Pierre001).
+Podés explorar el resto de mis repositorios públicos desde [mi perfil de GitHub](https://github.com/Jean-Pierre001).
