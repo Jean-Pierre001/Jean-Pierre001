@@ -61,7 +61,7 @@ Aplicación basada en Node.js y Express para administrar lugares y marcadores, g
 Proyecto full-stack con Node.js, Express y EJS. Integra una tienda para clientes con herramientas administrativas y funciones de gestión comercial.
 
 <p align="center">
-  <img src="assets/distribuidoras-preview.svg" alt="Vista conceptual de la tienda online para distribuidoras" width="100%" />
+  <img src="assets/demo-distribuidoras-dd-gpkorven.onrender.com_.png" alt="Vista conceptual de la tienda online para distribuidoras" width="100%" />
 </p>
 
 <sub>Vista conceptual del proyecto. Repositorio privado.</sub>
